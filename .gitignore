@@ -1,0 +1,6 @@
+node_modules/
+jobs.json
+.env
+*.db
+.DS_Store
+Thumbs.db
